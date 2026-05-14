@@ -77,6 +77,7 @@ SQL / Data Validation
 Retesting + Regression Checklist
         ↓
 UAT / Business Workflow Validation
+---
 
 ## 📊 Skills Snapshot
 
