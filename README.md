@@ -77,3 +77,69 @@ SQL / Data Validation
 Retesting + Regression Checklist
         ↓
 UAT / Business Workflow Validation
+
+## 📊 Skills Snapshot
+
+| Area | Skills |
+|---|---|
+| QA Testing | Manual Testing, Functional Testing, Negative Testing, Regression Testing, Retesting |
+| Test Documentation | Test Cases, Bug Reports, Regression Checklists, UAT Scenarios |
+| Technical QA | API Testing, SQL Validation, Data Verification, Backend Behavior Understanding |
+| API Testing | Postman, REST APIs, JSON, Status Codes, Request / Response Validation |
+| SQL Validation | SELECT, WHERE, JOIN, GROUP BY, Duplicate Checks, Data Consistency Checks |
+| Business Analysis | User Stories, Acceptance Criteria, Business Rules, Workflow Analysis |
+| Backend Background | PHP, Laravel, REST APIs, MySQL, CRUD, Authentication |
+| Tools | Postman, Jira, Git, GitHub, Excel, MySQL |
+
+---
+
+## 🎯 Current Direction
+
+I am building my profile as a **Technical QA Engineer with a Business Analysis mindset**, focusing on systems where quality depends on both technical validation and business-rule understanding.
+
+My current focus is on improving my ability to test and analyze real business systems by connecting:
+
+- Requirements and acceptance criteria
+- Test scenarios and test cases
+- Bug reports and defect analysis
+- API testing and response validation
+- SQL validation and data verification
+- Retesting and regression testing
+- UAT and business workflow validation
+
+I am especially interested in:
+
+- SaaS systems
+- E-Invoicing platforms
+- ERP / POS workflows
+- API and database validation
+- Business workflow testing
+- Application support and issue analysis
+
+---
+
+## 🧑‍💻 Development Background
+
+Before focusing deeply on Technical QA, I completed hands-on Laravel/PHP backend training where I worked with:
+
+- Laravel and PHP basics
+- RESTful APIs
+- Authentication using Laravel Sanctum
+- CRUD operations
+- MySQL database queries
+- Git and GitHub workflow
+
+This backend background helps me understand system behavior from both testing and development perspectives. It also helps me communicate better with developers, analyze API behavior, validate database results, and write stronger technical bug reports.
+
+---
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/mohammed-alazzeh](https://www.linkedin.com/in/mohammed-alazzeh)
+- **GitHub:** [github.com/mohamadalazzeh](https://github.com/mohamadalazzeh)
+- **Email:** hamodaalazzeh5@gmail.com
+- **Location:** Amman, Jordan
+
+---
+
+### Quality. Clarity. Business Value.
