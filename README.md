@@ -60,25 +60,6 @@ The portfolio includes:
 📄 **PDF Summary:** Add portfolio PDF link here
 
 ---
-
-## 🧭 My QA Workflow
-
-```text
-Requirement / Business Rule
-        ↓
-Test Scenario / Test Case
-        ↓
-UI / API Execution
-        ↓
-Bug Report or Passed Evidence
-        ↓
-SQL / Data Validation
-        ↓
-Retesting + Regression Checklist
-        ↓
-UAT / Business Workflow Validation
----
-
 ## 📊 Skills Snapshot
 
 | Area | Skills |
@@ -93,7 +74,6 @@ UAT / Business Workflow Validation
 | Tools | Postman, Jira, Git, GitHub, Excel, MySQL |
 
 ---
-
 ## 🎯 Current Direction
 
 I am building my profile as a **Technical QA Engineer with a Business Analysis mindset**, focusing on systems where quality depends on both technical validation and business-rule understanding.
@@ -143,4 +123,25 @@ This backend background helps me understand system behavior from both testing an
 
 ---
 
-### Quality. Clarity. Business Value.
+### Quality. Clarity. Busines
+## 🧭 My QA Workflow
+
+```text
+Requirement / Business Rule
+        ↓
+Test Scenario / Test Case
+        ↓
+UI / API Execution
+        ↓
+Bug Report or Passed Evidence
+        ↓
+SQL / Data Validation
+        ↓
+Retesting + Regression Checklist
+        ↓
+UAT / Business Workflow Validation
+
+
+
+
+s Value.
