@@ -56,8 +56,6 @@ The portfolio includes:
 
 > The goal of this portfolio is to show how I think as a QA Engineer: from requirement understanding to test design, defect reporting, API/SQL validation, retesting, regression, and UAT.
 
-📁 **Repository:** Add QA portfolio repository link here  
-📄 **PDF Summary:** Add portfolio PDF link here
 
 ---
 ## 📊 Skills Snapshot
